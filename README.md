@@ -6,7 +6,7 @@ A React frontend for a campus notification service that fetches, prioritizes, an
 
 ## 🔗 Live Demo
 
-> **Live Demo:** `<your deployed link here>`  
+> **Live Demo:** [https://ra2311003010171.netlify.app](https://ra2311003010171.netlify.app)  
 > Best viewed on desktop.
 
 ---

@@ -55,7 +55,15 @@ function App() {
             }}
           >
             <Typography variant="caption" sx={{ color: '#bdbdbd', fontWeight: 500, letterSpacing: 0.3 }}>
-              Built by Shivansh Thakral &nbsp;·&nbsp; RA2311003010171
+              Built by Shivansh Thakral &nbsp;·&nbsp; RA2311003010171 &nbsp;·&nbsp;
+              <a
+                href="https://ra2311003010171.netlify.app"
+                target="_blank"
+                rel="noreferrer"
+                style={{ color: '#9e9e9e', textDecoration: 'none' }}
+              >
+                ra2311003010171.netlify.app
+              </a>
             </Typography>
           </Box>
         </Box>
